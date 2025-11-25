@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",  
+    "PREDICTION_KEY": "ここにあなたの予測キーを貼り付けてください",       
+    "PREDICTION_URL": "ここにあなたの予測URLを貼り付けてください",          
+    "FUNCTIONS_WORKER_RUNTIME": "python"
+  },
+  "ConnectionStrings": {},
+  "Host": {}
+}
